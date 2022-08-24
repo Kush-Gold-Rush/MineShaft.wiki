@@ -3,6 +3,17 @@ Welcome to the MineShaft wiki!
 ## Manual of Env
 Currently the `ThetanArenaEnv` can be accessed with `from MineShaft import ThetanArenaEnv`
 
+Switch to `develop` branch
+```bash
+git checkout develop
+```
+
+Install dependencies first
+```bash
+pip install -r requirements.txt
+```
+
+Check the `test.py` change PPO to other model or implement your own model if you want.
 ```py3
 import time
 # Here we will use agent PPO from stable_baselines3
@@ -48,4 +59,9 @@ def main():
 
 if __name__ == '__main__':
 	main()
+```
+
+Run training and wait...
+```bash
+python test.py
 ```
